@@ -1,0 +1,8 @@
+[
+  { "id": 1, "title": "Roses", "description": "Classic and seasonal roses" },
+  { "id": 2, "title": "Bouquets", "description": "Curated floral bundles" },
+  { "id": 3, "title": "Plants", "description": "Indoor and outdoor greens" },
+  { "id": 4, "title": "Wedding", "description": "Ceremony and reception florals" },
+  { "id": 5, "title": "Sympathy", "description": "Thoughtful remembrance pieces" },
+  { "id": 6, "title": "Gifts", "description": "Flowers paired with extras" }
+]
