@@ -1,6 +1,6 @@
 <script setup>
 import { onMounted, ref } from 'vue'
-import CategoryCard from './CategoryCard.vue'
+import InfoCard from './InfoCard.vue'
 
 const categories = ref([])
 
@@ -14,7 +14,7 @@ onMounted(async () => {
   <section class="container pb-5">
     <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3">
       <div class="col" v-for="category in categories" :key="category.id">
-        <CategoryCard :title="category.title" :description="category.description" />
+        <InfoCard :title="category.title" :description="category.description" />
       </div>
     </div>
   </section>
