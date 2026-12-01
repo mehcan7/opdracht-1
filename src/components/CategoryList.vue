@@ -11,7 +11,8 @@ onMounted(async () => {
 </script>
 
 <template>
-  <section class="container pb-5">
+  <section id="shop" class="container pb-5">
+    <h2 class="visually-hidden">Our flowers</h2>
     <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3">
       <div class="col" v-for="category in categories" :key="category.id">
         <InfoCard :title="category.title" :description="category.description" />

@@ -18,6 +18,7 @@ onMounted(async () => {
 
 <template>
   <section id="animals" class="container pb-5">
+    <h2 class="visually-hidden">Animals in the garden</h2>
     <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-3">
       <div class="col" v-for="animal in animals" :key="animal.name">
         <InfoCard :title="animal.name" :description="animal.characteristics.habitat" />

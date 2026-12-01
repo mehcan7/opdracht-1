@@ -10,10 +10,12 @@ import SiteFooter from './components/SiteFooter.vue'
 
 <template>
   <SiteHeader />
-  <HeroSection />
-  <CategoryList />
-  <ShopInfo />
-  <AnimalHero />
-  <AnimalList />
+  <main>
+    <HeroSection />
+    <CategoryList />
+    <ShopInfo />
+    <AnimalHero />
+    <AnimalList />
+  </main>
   <SiteFooter />
 </template>

@@ -3,10 +3,10 @@ defineProps(['title', 'description'])
 </script>
 
 <template>
-  <div class="card h-100">
+  <article class="card h-100">
     <div class="card-body">
-      <h5>{{ title }}</h5>
+      <h3 class="h5">{{ title }}</h3>
       <p class="mb-0">{{ description }}</p>
     </div>
-  </div>
+  </article>
 </template>
